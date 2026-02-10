@@ -1,7 +1,7 @@
-# Scifi Stuff
+# Data Science Stuff using GSAP (experimental)
 
-A Pen created on CodePen.
+Original codepen:
 
 Original URL: [https://codepen.io/marioluevanos/pen/XKqNZB](https://codepen.io/marioluevanos/pen/XKqNZB).
 
-A project that didn't go anywhere. Took the header of that Scifi project and used it for Codepen. Code is ugly and horrible. 
+Code is ugly and horrible. Need to update from gsap 2.0 -> 3.x
